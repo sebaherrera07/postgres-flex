@@ -6,7 +6,7 @@ kill_timeout = 5
 processes = []
 
 [env]
-  PRIMARY_REGION = "ord"
+  PRIMARY_REGION = "gru"
 
 [checks]
   [checks.pg]
