@@ -64,6 +64,7 @@ RUN curl -fsSL https://www.postgresql.org/media/keys/ACCC4CF8.asc | gpg --dearmo
     echo "deb [signed-by=/usr/share/keyrings/postgresql-archive-keyring.gpg] http://apt.postgresql.org/pub/repos/apt/ noble-pgdg main" > /etc/apt/sources.list.d/pgdg.list && \
     apt-get update && apt-get install --no-install-recommends -y \
         postgresql-${PG_MAJOR_VERSION} \
+        postgresql-${PG_MAJOR_VERSION}-pgvector \
         postgresql-client-${PG_MAJOR_VERSION} \
         postgresql-contrib-${PG_MAJOR_VERSION} \
         postgresql-${PG_MAJOR_VERSION}-repmgr=${REPMGR_VERSION}

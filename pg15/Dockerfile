@@ -51,6 +51,10 @@ RUN apt-get update && apt-get install --no-install-recommends -y \
     postgresql-$PG_MAJOR-postgis-$POSTGIS_MAJOR \
     postgresql-$PG_MAJOR-postgis-$POSTGIS_MAJOR-scripts
 
+# pgvector
+RUN apt-get update && apt-get install --no-install-recommends -y \
+    postgresql-${PG_MAJOR_VERSION}-pgvector \
+
 # Haproxy
 RUN curl https://haproxy.debian.net/bernat.debian.org.gpg \
     | gpg --dearmor > /usr/share/keyrings/haproxy.debian.net.gpg
